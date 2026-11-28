@@ -1,0 +1,19 @@
+$kind: http-request
+name: http://localhost:8081/api/product
+description: ""
+url: http://localhost:8080/api/product
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \    \"name\" : \"iphone 15\",\r
+
+    \    \"description\": \"iphone\",\r
+
+    \    \"price\": \"78000\"\r
+
+    \r
+
+    }"
+order: 1000
